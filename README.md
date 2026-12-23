@@ -91,25 +91,6 @@ My deep interest in **Competitive Programming** drives me to continuously sharpe
 
 ---
 
-## ◈ Competitive Programming Profile
-
-<div align="center">
-
-| Platform | Handle | Rating / Rank | Details |
-|:---|:---:|:---:|:---|
-| **Codeforces** | [AtikshSingh007](https://codeforces.com/profile/AtikshSingh007) | **1245** | Pupil — consistent contest participant |
-| **LeetCode** | [AtikshSingh_007](https://leetcode.com/u/AtikshSingh_007/) | **1746** | 600+ problems solved |
-| **CodeChef** | [atikshsingh007](https://www.codechef.com/users/atikshsingh007) | **1606** | 3★ rated coder |
-| **CSES** | AtikshSingh007 | Active | CSES Problem Set — classic CP curriculum |
-| **GeeksForGeeks** | AtikshSingh007 | Active | DSA practice and contest participation |
-| **Combined** | All Platforms | **1000+** | Total problems solved across all platforms |
-
-</div>
-
-<br/>
-
----
-
 ## ◈ Featured Projects
 
 <details>
